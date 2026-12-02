@@ -1,14 +1,9 @@
-```
-__        __   _                            _        
-\ \      / /__| | ___ ___  _ __ ___   ___  | |_ ___  
- \ \ /\ / / _ \ |/ __/ _ \| '_ ` _ \ / _ \ | __/ _ \ 
-  \ V  V /  __/ | (_| (_) | | | | | |  __/ | || (_) |
-   \_/\_/ \___|_|\___\___/|_| |_| |_|\___|  \__\___/ 
-                                                     
-  ___             _      ____  _             _ _       
- / _ \__   ____ _| |    / ___|| |_ _   _  __| (_) ___  
-| | | \ \ / / _` | |____\___ \| __| | | |/ _` | |/ _ \ 
-| |_| |\ V / (_| | |_____|__) | |_| |_| | (_| | | (_) |
- \___/  \_/ \__,_|_|    |____/ \__|\__,_|\__,_|_|\___/ 
-                                                       
-```
+<p align="center">
+  <a href="https://www.ovalele.in/studio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/oval-studio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/oval-studio-light.svg" />
+      <img alt="Welcome to Oval Studio" src="./assets/oval-studio-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
